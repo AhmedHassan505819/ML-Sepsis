@@ -4,9 +4,9 @@
 ML course semester project — see `reports/synopsis.pdf` for the full proposal.
 
 ## Team
-- Name 1 — CMS ID
-- Name 2 — CMS ID
-- Name 3 — CMS ID
+- Ahmed Hassan Raza — 511263
+- M. Usman Amjad — 516261
+- Malik Samar Abbas — 509701
 
 ## Project summary
 
